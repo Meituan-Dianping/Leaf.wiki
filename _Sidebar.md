@@ -1,3 +1,3 @@
 ## 常用
-* Home
+* [Home](https://github.com/Meituan-Dianping/Leaf/wiki)
 * ReleaseNote
