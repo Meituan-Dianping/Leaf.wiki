@@ -1,3 +1,3 @@
 ## 常用
-### * Home
-### * ReleaseNote
+* Home
+* ReleaseNote
